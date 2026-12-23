@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Набросок для La Crème</title>
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>@font-face{font-family:PF;font-weight:600;font-display:swap;src:url(fonts/pf-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Golos;font-weight:400;font-display:swap;src:url(fonts/golos-cyrillic-400.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Golos;font-weight:600;font-display:swap;src:url(fonts/golos-cyrillic-600.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Golos;font-weight:800;font-display:swap;src:url(fonts/golos-cyrillic-800.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:PF;font-weight:600;font-display:swap;src:url(fonts/pf-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}@font-face{font-family:Golos;font-weight:400;font-display:swap;src:url(fonts/golos-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}@font-face{font-family:Golos;font-weight:600;font-display:swap;src:url(fonts/golos-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}@font-face{font-family:Golos;font-weight:800;font-display:swap;src:url(fonts/golos-latin-800.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+:root{color-scheme:light;--k:#23234a;--l:#b9a3ec;--p:#f3eff8}
+*{box-sizing:border-box;min-width:0;margin:0}body{background:var(--l);color:var(--k);font:17px/1.55 Golos,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:PF,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,62px)}h2{font-size:clamp(30px,4.2vw,46px)}
+.w{max-width:1140px;margin:auto;padding-inline:clamp(16px,5vw,40px)}.band{padding-block:clamp(44px,6.5vw,84px)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{padding-block:20px;font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 384px;gap:32px clamp(28px,7vw,100px);align-items:center;padding-bottom:60px}
+.hero p{font-size:19px;margin-top:18px;max-width:30em}.hero .try{font-weight:800}
+.ph{width:384px;height:760px;max-width:100%;background:#111;border-radius:46px;padding:11px;justify-self:center}
+.ph iframe{display:block;width:100%;height:100%;border:0;border-radius:36px;background:var(--p)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.ph{height:660px}}
+</style>
+<div class="w top">Behappy, предложение для La Crème</div>
+<main><section class="hero w"><div><h1>Клиент сам собирает торт, вы получаете готовый заказ</h1>
+<p>Сейчас на вашем сайте заказ временно недоступен. Это набросок страницы, которая может его вернуть.</p>
+<p class="try">Попробуйте в телефоне: выберите цвет, вес и украшение, напишите имя.</p></div>
+<div class="ph"><iframe src="demo.html" title="Набросок конструктора торта"></iframe></div></section>
+<style>
+.how{background:var(--k);color:#fff}.how ol{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.how li{border-top:3px solid var(--l);padding-top:14px}.how b,.inc b{display:block;font-size:20px;line-height:1.3;margin-bottom:5px}
+@media(max-width:720px){.how ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how band"><div class="w"><h2>Как это работает</h2><ol><li><b>Клиент собирает торт</b>Видит на экране, что получится, ещё до переписки.</li><li><b>Заказ приходит в WhatsApp</b>Одним сообщением: цвет, вес, украшение, начинка, надпись и дата.</li><li><b>Вы подтверждаете</b>Остаётся назвать цену и время. Не нужно задавать одни и те же вопросы.</li></ol></div></section>
+<style>
+.inc{background:#fff}.inc .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px clamp(28px,6vw,80px)}
+.inc ul{list-style:none;padding:0;border-top:3px solid}.inc li{padding:16px 0;border-bottom:1px solid #23234a40}
+@media(max-width:760px){.inc .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="inc band"><div class="w"><div><h2>Готовая версия будет лучше</h2><p style="margin-top:14px">Торт здесь нарисован, а начинки и веса взяты для примера. Вот что сделаем вместе с вами.</p></div>
+<ul><li><b>Ваши торты</b>Настоящие фото, начинки, веса и цены.</li><li><b>Ваш стиль</b>Логотип, цвета и шрифты бутика.</li><li><b>Выбор бутика и доставка</b>Клиент укажет, где забрать торт или куда привезти.</li><li><b>Ссылка куда угодно</b>Подойдёт для Instagram, автоответа в WhatsApp и вашего сайта.</li></ul></div></section>
+<style>
+.end p{font-size:19px;margin:14px 0 22px;max-width:36em}.end a{display:inline-block;background:var(--k);color:#fff;text-decoration:none;font-weight:800;padding:16px 24px;border-radius:14px}
+.end small{display:block;margin-top:34px;font-size:15px}
+</style>
+<section class="end band"><div class="w"><h2>Что дальше</h2><p>Если идея нравится, напишите, что изменить или добавить. От вас понадобятся фото тортов, список начинок и цены. Стоимость назовём до начала работы.</p>
+<a href="https://wa.me/77086417512">WhatsApp: +7 708 641 75 12</a><small>Это предложение студии Behappy, а не официальная страница La Crème.</small></div></section></main>
+</body></html>
